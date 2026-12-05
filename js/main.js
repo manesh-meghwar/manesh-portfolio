@@ -35,10 +35,45 @@ if (footer) {
 }
 
 const projects = [
-  ["ChatModel-Groq – GenAI Chatbot", "GENAI · CHATBOT", "A context-aware, dynamic chatbot built with Streamlit, LangChain, and Groq. It leverages the ultra-fast openai/gpt-oss-20b model to provide real-time responses while remembering conversation history. Features a ChatGPT-like UI and secure API key management.", "chatmodel-groq", "https://github.com/manesh-meghwar/ChatModel-Groq"],
-  ["BookWise – Book Recommendation System", "ML · RECOMMENDER SYSTEM", "BookWise is an end-to-end machine-learning recommendation system built with Python and Flask. It analyzes more than 1.14 million reader interactions from the Book-Crossing dataset and combines popularity-based ranking with item-based collaborative filtering and cosine similarity. The system delivers relevant book recommendations through a responsive light-and-dark interface using precomputed model artifacts for faster results.", "assets/projects/bookwise.png", "https://github.com/manesh-meghwar/book-recommendation-system"],
-  ["Olympics Insight – Interactive Data Analytics Dashboard", " Olympics Insight Dashboard", "Olympics Insight is an interactive sports analytics dashboard built with Python, Pandas, Plotly, and Streamlit. It transforms 271,000+ athlete-event records into insights on medal trends, country performance, athlete demographics, participation growth, and historical Olympic patterns. The dashboard includes dynamic filters, responsive visualizations, and downloadable data for deeper exploration.", "assets/projects/olympics.png", "https://olympics-insight-dashboard.onrender.com/"],
-  ["Bidme", "Laravel · REST APIs", "Contributed to the backend development of Birdme’s Android application by building and maintaining RESTful APIs with PHP and Laravel. The APIs supported mobile workflows for invoice creation, customer and product management, business reporting, payment-related operations, and data exchange between the application and backend services. This work focused on reliable API integration, structured data handling, validation, and secure communication to deliver a consistent mobile experience", "assets/projects/bidme.png", "https://play.google.com/store/apps/details?id=com.birdme"],
+  [
+    "YouTube Chat Copilot – AI Video Research Assistant",
+    "GENERATIVE AI · RAG · CHROME EXTENSION",
+    "Built an AI-powered application that allows users to interact with YouTube videos through natural-language questions. The system extracts video transcripts in English, Hindi, and Urdu, processes the content using LangChain, and retrieves relevant information through Hugging Face embeddings and FAISS vector search. Integrated Groq-powered LLM inference with a FastAPI backend and developed a Chrome Extension using Manifest V3, enabling users to ask questions directly from their browser without leaving the video page. Designed the RAG pipeline with transcript-grounded prompting to keep responses focused on the video's content.",
+    "assets/projects/youtube-chat-copilot.png",
+    "https://github.com/manesh-meghwar/youtube-chat-chrome-extension"
+  ],
+  [
+    "ChatModel-Groq – Conversational GenAI Assistant",
+    "GENERATIVE AI · LANGCHAIN · LLM APPLICATIONS",
+    "Developed an interactive AI chatbot using Python, Streamlit, LangChain, and Groq, integrating the openai/gpt-oss-20b language model for fast, conversational responses. Implemented conversation-history management to maintain context across interactions, along with a ChatGPT-inspired interface and secure API key handling. The project demonstrates practical LLM integration, prompt-based interaction, and the development of user-friendly Generative AI applications.",
+    "chatmodel-groq",
+    "https://github.com/manesh-meghwar/ChatModel-Groq"
+  ],
+
+  ["Text Summarization – NLP Application", 
+    "NLP · TRANSFORMERS · DEEP LEARNING", 
+    "Developed an end-to-end abstractive text summarization system using Python, Hugging Face Transformers, and the Pegasus model. Fine-tuned google/pegasus-cnn_dailymail on the SAMSum dialogue dataset to generate concise summaries of conversations and English text. Built a Streamlit interface with Short, Medium, and Long summary options, evaluated model performance using ROUGE metrics, and included an optional FastAPI endpoint for API-based predictions.", 
+    "assets/projects/text-summarization.png",  
+    "https://github.com/manesh-meghwar/Text-Summarization-Project"
+  ],
+  ["BookWise – Book Recommendation System", 
+    "ML · RECOMMENDER SYSTEM", 
+    "BookWise is an end-to-end machine-learning recommendation system built with Python and Flask. It analyzes more than 1.14 million reader interactions from the Book-Crossing dataset and combines popularity-based ranking with item-based collaborative filtering and cosine similarity. The system delivers relevant book recommendations through a responsive light-and-dark interface using precomputed model artifacts for faster results.", 
+    "assets/projects/bookwise.png", 
+    "https://github.com/manesh-meghwar/book-recommendation-system"
+  ],
+  ["Olympics Insight – Interactive Data Analytics Dashboard", 
+    " Olympics Insight Dashboard", 
+    "Olympics Insight is an interactive sports analytics dashboard built with Python, Pandas, Plotly, and Streamlit. It transforms 271,000+ athlete-event records into insights on medal trends, country performance, athlete demographics, participation growth, and historical Olympic patterns. The dashboard includes dynamic filters, responsive visualizations, and downloadable data for deeper exploration.", 
+    "assets/projects/olympics.png", 
+    "https://olympics-insight-dashboard.onrender.com/"
+  ],
+  ["Bidme", 
+    "Laravel · REST APIs", 
+    "Contributed to the backend development of Birdme’s Android application by building and maintaining RESTful APIs with PHP and Laravel. The APIs supported mobile workflows for invoice creation, customer and product management, business reporting, payment-related operations, and data exchange between the application and backend services. This work focused on reliable API integration, structured data handling, validation, and secure communication to deliver a consistent mobile experience", 
+    "assets/projects/bidme.png", 
+    "https://play.google.com/store/apps/details?id=com.birdme"
+  ],
   ["The Darzee – On-Demand Tailoring Platform", "Laravel · REST APIs", "Contributed to The Darzee, an on-demand tailoring platform that enables women to design dresses digitally and receive finished garments at home. Developed backend functionality, REST APIs, database operations, and an administrative panel using PHP, Laravel, and MySQL.", "assets/projects/the-darzee.jpg", ""],
   ["MyCart Inventory System", "Laravel", "Developed a product inventory management system using PHP, Laravel, Magento, and MySQL to manage product records, stock levels, and inventory operations for managing products and operational data.", "assets/projects/mycart.jpg", ""],
   ["Objexyz Website", "WordPress", "Developed the OBJEXYZ WordPress website in 2021 to showcase its 3D printers, on-demand printing services, and related products. The project included responsive page development, product and service presentation, e-commerce functionality, and an accessible user experience across desktop and mobile devices.", "assets/projects/objexyz.png", "https://objexyz.com"],
